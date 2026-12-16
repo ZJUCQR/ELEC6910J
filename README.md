@@ -28,51 +28,13 @@
 | ✂️ | **[Cheat Sheet](https://zjucqr.github.io/ELEC6910J/#midterm)** | A4 双面横排，PDF 直接打印，DOCX 可自行增删 |
 | 📐 | **[作业解答](homework/)** | Homework 1–2 的题面与解答 PDF |
 
-## 🚀 本地运行
+## 🚀 本地预览
 
 ```sh
-python3 -m venv .venv
-source .venv/bin/activate
+python3 -m venv .venv && source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m mkdocs serve        # http://127.0.0.1:8000
 ```
-
-发布前自检（CI 用的是同一条命令）：
-
-```sh
-python -m mkdocs build --strict
-```
-
-`--strict` 会检查内部链接、锚点，并校验课件 PDF 的 SHA-256。推送 `main` 后 GitHub Actions 自动构建并发布到 Pages。
-
-## 🗺️ 目录结构
-
-| 路径 | 用途 |
-| --- | --- |
-| `docs/index.md` | 分数构成、考试安排、公式速查、课件下载 |
-| `docs/mock-exam.md` | 期中模拟卷与逐题解答 |
-| `docs/chapters/` | 12 章笔记与答案 |
-| `docs/assets/pdf/` | 7 份课件 PDF，每份只保存一次 |
-| `docs/assets/exam/` | 期中 cheat sheet（PDF / DOCX） |
-| `docs/assets/figures/` | 课件截图与模拟卷 SVG，模拟卷图用 `mock-` 前缀 |
-| `docs/assets/theme/` | 页面样式 `site.css` 与交互脚本 `site.js` |
-| `docs/assets/math/` | KaTeX 渲染文件、许可证与字体 |
-| `homework/` | 作业题面与解答 PDF |
-| `course.json` | 课件页数、章节范围与 SHA-256 |
-| `hooks.py` | 构建钩子：渲染课件图片、校验 PDF、生成旧链接跳转 |
-
-依赖统一放在 `requirements.txt`；`site/`、`__pycache__/` 是可删除的构建产物。
-
-## 🛠️ 编辑约定
-
-正文引用课件原图，用讲次加页码，构建时自动渲染：
-
-```text
-{{ slide lec01-02 16 | 房价回归 }}
-```
-
-- 截图按“讲次＋页码”保存在 `docs/assets/figures/`，只保留正文实际引用的图片。
-- **更换 PDF 时同步 `course.json` 里的页数和 SHA-256**，否则 `--strict` 构建会直接失败。
 
 ---
 
