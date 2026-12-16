@@ -87,6 +87,15 @@ body { -webkit-font-smoothing: antialiased; }
 .md-typeset .slide-figure figcaption { max-width: 100%; font-size: .62rem; line-height: 1.7; color: var(--muted); font-style: normal; padding: .65rem .45rem; margin: 0; text-align: left; }
 .md-typeset .slide-figure figcaption a { white-space: nowrap; }
 .source-note { color: var(--muted); border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1rem; font-size: .66rem; }
+.grade-bar { display: flex; margin: 1.5rem 0 0; border-radius: .2rem; overflow: hidden; }
+.grade-bar > span { display: block; height: .62rem; flex: 0 0 auto; box-shadow: inset -2px 0 0 var(--md-default-bg-color); }
+.grade-bar > span:last-child { box-shadow: none; }
+.grade-group { display: flex; margin-bottom: 1.5rem; font-size: .56rem; letter-spacing: .14em; color: var(--muted); }
+.grade-group > i { flex: 0 0 auto; }
+.grade-group > span { flex: 0 0 auto; text-align: center; font-style: normal; border-top: 1px solid var(--line); margin-top: .32rem; padding-top: .3rem; }
+.md-typeset .gdot { display: inline-block; width: .42rem; height: .42rem; border-radius: 100%; margin-right: .45rem; vertical-align: .02rem; }
+.g1 { background: #8d9a88; } .g2 { background: #c0894b; } .g3 { background: #a9603f; }
+.g4 { background: #2f6552; } .g5 { background: #4e8571; }
 .course-cover { position: relative; padding: 1.1rem 0 0; overflow: hidden; }
 .cover-label, .eyebrow { font-size: .6rem; letter-spacing: .14em; font-weight: 650; color: var(--muted); }
 .cover-label { display: flex; align-items: center; gap: .5rem; margin-bottom: 1.5rem; }

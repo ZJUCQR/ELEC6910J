@@ -19,6 +19,23 @@ hide:
 
 </div>
 
+## Grading · 分数构成 {#grading}
+
+<div class="grade-bar" role="img" aria-label="分数构成：出勤 10%，作业 20%，期中考试 10%，项目展示 30%，项目报告 30%">
+<span class="g1" style="width:10%" title="出勤 10%"></span><span class="g2" style="width:20%" title="作业 20%"></span><span class="g3" style="width:10%" title="期中考试 10%"></span><span class="g4" style="width:30%" title="项目展示 30%"></span><span class="g5" style="width:30%" title="项目报告 30%"></span>
+</div>
+<div class="grade-group" aria-hidden="true"><i style="width:40%"></i><span style="width:60%">PROJECT · 60%</span></div>
+
+| 项目 | 权重 |
+| --- | --- |
+| <span class="gdot g1"></span>出勤 Attendance | **10%** |
+| <span class="gdot g2"></span>作业 Assignments | **20%** |
+| <span class="gdot g3"></span>期中考试 Exam | **10%** |
+| <span class="gdot g4"></span>项目展示 Presentation | **30%** |
+| <span class="gdot g5"></span>项目报告 Report | **30%** |
+
+出勤：每次课**随机点几位同学**，不是全员点名。
+
 ## Mid-Term Exam · 期中考试 {#midterm}
 
 | 项目 | 安排 |
@@ -29,6 +46,8 @@ hide:
 | 可携带物品 | **一张双面 A4 cheatsheet**、计算器 |
 
 如有时间冲突，请提前联系助教（TAs）。
+
+**Cheat Sheet（A4 双面横排）**：[下载 PDF](assets/exam/ELEC6910J_Midterm_CheatSheet_A4_Landscape.pdf)（直接打印） · [下载 DOCX](assets/exam/ELEC6910J_Midterm_CheatSheet_A4_Landscape.docx)（可自行增删）
 
 <details id="slides" markdown="1">
 <summary>原课件下载</summary>
