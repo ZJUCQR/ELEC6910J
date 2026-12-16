@@ -4,7 +4,6 @@ __pycache__/
 *.pyc
 .DS_Store
 /*.pdf
-/考试/
 
 # 作业源文件只在本地保留，不公开
 homework/**/*.py
