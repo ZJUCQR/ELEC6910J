@@ -47,7 +47,21 @@ hide:
 
 如有时间冲突，请提前联系助教（TAs）。
 
-**Cheat Sheet（A4 双面横排）**：[下载 PDF](assets/exam/ELEC6910J_Midterm_CheatSheet_A4_Landscape.pdf)（直接打印） · [下载 DOCX](assets/exam/ELEC6910J_Midterm_CheatSheet_A4_Landscape.docx)（可自行增删）
+### Cheat Sheet · 双面 A4 {#cheatsheet}
+
+考试可带的一张双面 A4，两页内容直接看：点击任意一页可放大。
+
+<figure class="slide-figure" markdown="1">
+[![Cheat Sheet 第 1 页：Bandits、MDP、Bellman 与动态规划](assets/figures/cheatsheet-p1.webp)](assets/figures/cheatsheet-p1.webp){ .slide-zoom aria-label="放大：Cheat Sheet 第 1 页" }
+<figcaption markdown="span">第 1 页 · Bandits、MDP、Bellman、动态规划</figcaption>
+</figure>
+
+<figure class="slide-figure" markdown="1">
+[![Cheat Sheet 第 2 页：Monte-Carlo、TD、SARSA 与 Q-learning](assets/figures/cheatsheet-p2.webp)](assets/figures/cheatsheet-p2.webp){ .slide-zoom aria-label="放大：Cheat Sheet 第 2 页" }
+<figcaption markdown="span">第 2 页 · Monte-Carlo、TD、SARSA、Q-learning</figcaption>
+</figure>
+
+下载：[PDF](assets/exam/ELEC6910J_Midterm_CheatSheet_A4_Landscape.pdf)（直接打印） · [DOCX](assets/exam/ELEC6910J_Midterm_CheatSheet_A4_Landscape.docx)（可自行增删）
 
 <details id="slides" markdown="1">
 <summary>原课件下载</summary>
