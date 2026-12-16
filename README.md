@@ -57,7 +57,7 @@ python -m mkdocs build --strict
 | `docs/assets/figures/` | 课件截图与模拟卷 SVG，模拟卷图用 `mock-` 前缀 |
 | `docs/assets/theme/` | 页面样式 `site.css` 与交互脚本 `site.js` |
 | `docs/assets/math/` | KaTeX 渲染文件、许可证与字体 |
-| `homework/` | 作业题面与解答 PDF（代码与 `.tex` 源文件不入库） |
+| `homework/` | 作业题面与解答 PDF |
 | `course.json` | 课件页数、章节范围与 SHA-256 |
 | `hooks.py` | 构建钩子：渲染课件图片、校验 PDF、生成旧链接跳转 |
 
@@ -73,7 +73,6 @@ python -m mkdocs build --strict
 
 - 截图按“讲次＋页码”保存在 `docs/assets/figures/`，只保留正文实际引用的图片。
 - **更换 PDF 时同步 `course.json` 里的页数和 SHA-256**，否则 `--strict` 构建会直接失败。
-- 作业目录只公开 PDF，`.py` 与 `.tex` 已在 `.gitignore` 中忽略。
 
 ---
 
